@@ -1,6 +1,6 @@
 package exercicios_aulas;
 
-public class aula65OperadoresBitwise {
+public class aula65OperadoresBitwise_1 {
 
     public static void main(String[] args) {
 
